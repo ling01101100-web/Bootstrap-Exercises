@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#nav">
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark position-fixed top-0 z-1 w-100" id="nav">
+        <div class="container">
+            <a href="#home" class="navbar-brand">CompanyName</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav-nav"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="nav-nav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="#features" class="nav-link">Features</a></li>
+                    <li class="nav-item"><a href="#testimonials" class="nav-link">Testimonials</a></li>
+                    <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <main>
+        <section class="bg-light" id="home" style="margin-top: 56px;">
+            <div class="container py-5 text-center">
+                <hgroup>
+                    <h1 class="display-5 fw-normal">Welcome to Our Company</h1>
+                    <p>We provide innovation solutions for all your business needs</p>
+                </hgroup>
+                <button class="btn btn-primary" type="button">Get Started</button>
+            </div>
+        </section>
+        <section id="features">
+            <div class="container py-5 text-center">
+                <h2 class="mb-5">Our Features</h2>
+                <div class="row gap-md-0 gap-3">
+                    <div class="col-md-4">
+                        <div class="card h-100">
+                            <i class="bi bi-graph-up card-img-top display-1 text-primary"></i>
+                            <div class="card-body">
+                                <h3 class="card-title">Advanced Analytics</h3>
+                                <p class="card-text">Our platform provides detailed analytics to help you make informed decisions.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card h-100">
+                            <i class="bi bi-shield-check card-img-top display-1 text-primary"></i>
+                            <div class="card-body">
+                                <h3 class="card-title">Secure Platform</h3>
+                                <p class="card-text">Your data is protected with state-of-the-art security measures.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card h-100">
+                            <i class="bi bi-headset card-img-top display-1 text-primary"></i>
+                            <div class="card-body">
+                                <h3 class="card-title">24/7 Support</h3>
+                                <p class="card-text">Our customer support team is available round the clock to assist you.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="bg-light" id="testimonials">
+            <div class="container py-5">
+                <h2 class="mb-5 text-center">What Our Clients Say</h2>
+                <div class="alert alert-success text-success">
+                    <span class="fs-5 fw-semibold">Amazing Service!</span>
+                    <br>
+                    "I've been using this company's services for over a year now, and I'm extremely satisfied with their performance. Their customer support is outstanding!"
+                    <hr>
+                    - John Doe, CEO of Example Corp.
+                </div>
+            </div>
+        </section>
+        <section id="contact">
+            <div class="container py-5">
+                <h2 class="mb-5 text-center">Contact Us</h2>
+                <form action="">
+                    <div class="mb-3">
+                        <label for="name" class="form-label">Name</label>
+                        <input type="text" class="form-control" id="name">
+                    </div>
+                    <div class="mb-3">
+                        <label for="email" class="form-label">Email</label>
+                        <input type="email" class="form-control" id="email">
+                    </div>
+                    <div class="mb-3">
+                        <label for="message" class="form-label">Message</label>
+                        <textarea name="" id="message" class="form-control" row="5"></textarea>
+                    </div>
+                    <button class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </section>
+    </main>
+    <footer class="bg-dark">
+        <div class="container py-3 text-light text-center">
+            <div class="d-flex justify-content-center gap-3 mb-3">
+                <i class="bi bi-facebook"></i>
+                <i class="bi bi-twitter"></i>
+                <i class="bi bi-instagram"></i>
+                <i class="bi bi-linkedin"></i>
+            </div>
+            © 2025 CompanyName. All Rights reserved.
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
